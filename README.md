@@ -27,4 +27,4 @@ Nhận giọng nói tiếng Việt, chuyển thành chuỗi biểu diễn bằng
 
 ## Video 
 
-[Video demo sản phẩm](abc)
+[Video demo sản phẩm](https://youtu.be/pf5nkIXftvY?si=jFd4JJ1Wl71PgdSb)
